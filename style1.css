@@ -1,0 +1,89 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;         /* important */
+}
+
+body {
+  background: url("img.png") no-repeat center center fixed;
+  background-size: cover;
+}
+.container{
+    height: auto;
+    width: auto;
+    display:flex;
+    justify-content: flex-start;
+    gap:5%;
+    padding-top: 4%;
+
+}
+.box {
+  display: flex;
+  align-items: center;        /* ✅ vertical center */
+  justify-content: space-between;
+  padding: 0 20px;
+  background: rgba(181, 198, 186, 0.9);
+  border-radius: 50px;
+  height: 79px;
+  width: 81%;
+  position: relative;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.text {
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1;
+  height: auto;
+  display: flex;
+  align-items: center;
+}
+
+.left-text {
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.right-text {
+  margin-left: auto; /* Pushes this text to the extreme right */
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+}
+.icons{
+    padding-left: 10px;
+    padding-top: 20px;
+}
+
+.list,
+.list * {
+  box-sizing: border-box;
+}
+.list {
+  display: flex;
+  flex-direction: column;  /* stack tasks vertically */
+  gap: 10px;               /* spacing between rows */
+  background: rgba(181, 198, 186, 0.9);
+  border-radius: 50px;
+  height: auto;
+  position: center;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+}
+.holder{
+  background: #ffffff;
+  border-radius: 50px;
+  width: 218px;
+  height: 88px;
+  margin: 0 auto;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.8);
+  
+}
+.icon{
+    padding: 0px;
+}

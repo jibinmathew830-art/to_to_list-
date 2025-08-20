@@ -1,0 +1,68 @@
+.entr {
+  position: relative;
+  background: #ffffff;
+  border-radius: 50px;
+  height: 91px;
+  width: auto;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  padding: 0 60px; /* leave space for tick & trash */
+  margin: 15px 0;
+}
+
+/* Tick button (left) */
+.tick {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Trash button (right) */
+.trash {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Text stays centered in row */
+.text {
+  position: absolute;
+  top: 50%;                  /* push text down halfway */
+  left: 50%;                 /* push text to horizontal center */
+  transform: translate(-50%, -50%); /* pull it back by half width & half height */
+  text-align: center;
+  color: #000000;
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 120px); /* avoid overlapping buttons */
+}
+
+/* style.css */
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+.list,
+.list * {
+  box-sizing: border-box;
+}
+.list {
+  display: flex;
+  flex-direction: column;  /* stack tasks vertically */
+  gap: 10px;               /* spacing between rows */
+  background: rgba(181, 198, 186, 0.9);
+  border-radius: 50px;
+  height: auto;
+  position: center;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+}
+
